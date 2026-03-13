@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1C1C2E;
+  --color-navy-light: #252540;
+  --color-navy-lighter: #2E2E50;
+  --color-gold: #FFD700;
+  --color-gold-dark: #B8960C;
+  --color-gold-light: #FFE44D;
+  --color-crimson: #C0392B;
+  --color-crimson-dark: #922B21;
+  --color-crimson-light: #E74C3C;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #1C1C2E;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+    background-color: #1C1C2E;
+  }
+}
+
+@layer utilities {
+  .safe-area-inset-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
